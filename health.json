@@ -1,0 +1,86 @@
+{
+  "checked_at": "12-26 02:16",
+  "ok_apps": 362,
+  "dead_apps": 11,
+  "unique_urls": 371,
+  "dead": [
+    {
+      "apps": [
+        "AltBridge"
+      ],
+      "url": "https://github.com/iLuxb/Alxa/releases/download/ios-v2.12.9/Alxa.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "BCD"
+      ],
+      "url": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "AZCar 零控"
+      ],
+      "url": "https://github.com/DaZuiZZZZ/AZCarZero/releases/download/v2.6.0/AZCarZero-2.6.0.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "ipatool"
+      ],
+      "url": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.5.2/ipatool-ios.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "Multigravity"
+      ],
+      "url": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.8-beta.2-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "noise"
+      ],
+      "url": "https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "WTMate"
+      ],
+      "url": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "WyGram"
+      ],
+      "url": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "尽欢"
+      ],
+      "url": "https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "网络测速"
+      ],
+      "url": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "红旗LINK"
+      ],
+      "url": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
+      "code": 404
+    }
+  ],
+  "unknown": []
+}

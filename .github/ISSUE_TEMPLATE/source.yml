@@ -1,0 +1,12 @@
+name: 📦 投稿软件源
+description: 有好源想推荐给 HOOERLAB 收录
+title: "[投稿源] "
+labels: ["source"]
+body:
+  - type: input
+    id: source-url
+    attributes: {label: 源地址, placeholder: https://.../source.json}
+    validations: {required: true}
+  - type: textarea
+    id: intro
+    attributes: {label: 这个源好在哪, placeholder: App 数量、特色、更新频率}

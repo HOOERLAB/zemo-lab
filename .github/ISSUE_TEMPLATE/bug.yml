@@ -1,0 +1,16 @@
+name: 🛠 报告失效
+description: 哪个 App 下载不了或装不上，在这里报
+title: "[失效] "
+labels: ["bug"]
+body:
+  - type: input
+    id: app-name
+    attributes: {label: App 名字}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: 版本号}
+  - type: textarea
+    id: error
+    attributes: {label: 报错情况, placeholder: 下载失败 / 安装失败 / 打开闪退，贴报错原文}
+    validations: {required: true}

@@ -1,0 +1,19 @@
+name: 🌠 许愿一个 App
+description: 想要哪个 App 进 HOOERLAB 软件源，在这里许愿
+title: "[许愿] "
+labels: ["wish"]
+body:
+  - type: input
+    id: app-name
+    attributes: {label: App 名字, placeholder: 例如 MeloNX}
+    validations: {required: true}
+  - type: input
+    id: app-link
+    attributes: {label: 官方仓库或下载链接, placeholder: 只收公开可分发的链接}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: 为什么想要它, placeholder: 一句话说清用途}
+  - type: markdown
+    attributes:
+      value: 每周汇总许愿排名并投票，收录后回帖附链接。许愿不保证收录。
