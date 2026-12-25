@@ -189,7 +189,7 @@ def build_section(today, total, added, updated, removed, health, checked_at):
 <div style="display:flex;gap:10px;flex-wrap:wrap">
 {btn(REPO + '/issues/new?template=wish.yml', '许愿一个 App', 'Wish for an App')}
 {btn(REPO + '/issues/new?template=bug.yml', '报告失效', 'Report a Dead Link')}
-{btn(REPO + '/discussions', '看大家许愿', 'See All Wishes')}
+{btn(REPO + '/issues?q=is%3Aissue+label%3Awish', '看大家许愿', 'See All Wishes')}
 </div>
 <p data-en="Wishes are tallied weekly and voted on for priority inclusion; we reply with the link once added. Wishing doesn\'t guarantee inclusion — publicly distributable links only." style="color:#cdc3e1;font-size:15px;margin:12px 2px">每周汇总许愿排名，投票定优先收录；收录后回帖附链接。许愿不保证收录，只收公开可分发的链接。</p>
 <!--/RETENTION-->"""
