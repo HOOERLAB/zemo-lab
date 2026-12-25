@@ -1,0 +1,57 @@
+{
+  "name": "HOOERLAB 软件源",
+  "identifier": "com.hooerlab.source",
+  "subtitle": "自己的软件源 · 自己的 App · 自己的 AI",
+  "description": "HOOERLAB 精选自签工具与本地 AI，官方直达。",
+  "iconURL": "https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/assets/logo.png",
+  "website": "https://hooerlab.github.io/zemo-lab/",
+  "tintColor": "#A855F7",
+  "apps": [
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "一个名额装无限 App",
+      "version": "1.0",
+      "versionDate": "2025-12-25",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases",
+      "localizedDescription": "官方 Release 下载合体版。",
+      "iconURL": "https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/assets/logo.png",
+      "tintColor": "#A855F7"
+    },
+    {
+      "name": "SideStore",
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "developerName": "SideStore",
+      "subtitle": "免电脑自签",
+      "version": "1.0",
+      "versionDate": "2025-12-25",
+      "downloadURL": "https://github.com/SideStore/SideStore/releases",
+      "localizedDescription": "官方 Release。",
+      "iconURL": "https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/assets/logo.png",
+      "tintColor": "#A855F7"
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stikdebug.app",
+      "developerName": "StikDebug",
+      "subtitle": "JIT 调试",
+      "version": "3.4.0",
+      "versionDate": "2025-12-25",
+      "downloadURL": "https://github.com/StikDebug/StikDebug/releases",
+      "localizedDescription": "官方 Release。",
+      "iconURL": "https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/assets/logo.png",
+      "tintColor": "#A855F7"
+    }
+  ],
+  "news": [
+    {
+      "title": "HOOERLAB 开张",
+      "identifier": "hooerlab-opening",
+      "caption": "2025 圣诞开张 · 不升系统 · 不用电脑 · 不受审核",
+      "date": "2025-12-25",
+      "tintColor": "#FACC15",
+      "url": "https://hooerlab.github.io/zemo-lab/"
+    }
+  ]
+}

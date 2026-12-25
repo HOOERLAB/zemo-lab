@@ -1,3 +1,5 @@
+<p align="center"><a href="https://hooerlab.github.io/zemo-lab/"><img src="https://img.shields.io/badge/🌐-HOOERLAB%20专属主页-FACC15?style=for-the-badge"></a></p>
+
 <p align="center"><img src="assets/banner.png" alt="HOOERLAB" width="100%"></p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=900&lines=%E5%85%8D%E7%94%B5%E8%84%91%E8%87%AA%E7%AD%BE%EF%BC%8C%E5%85%A8%E9%93%BE%E8%B7%AF%E6%89%93%E9%80%9A;%E6%9C%AC%E5%9C%B0%20AI%EF%BC%8C%E7%AC%AC%E4%B8%80%E8%A6%81%E6%B1%82%EF%BC%9A%E6%97%A0%E5%AE%A1%E6%A0%B8%E3%80%82;%E4%BB%8E%E6%94%B6%E8%97%8F%E5%88%AB%E4%BA%BA%E7%9A%84%E4%BB%93%E5%BA%93%E5%BC%80%E5%A7%8B%EF%BC%8C%E7%BB%88%E7%82%B9%E6%98%AF%E5%88%AB%E4%BA%BA%E6%94%B6%E8%97%8F%E6%88%91%E7%9A%84" alt="HOOERLAB"></p>
