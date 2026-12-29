@@ -29,7 +29,7 @@
 - [一键加到 SideStore](sidestore://source?url=https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json)
 - [一键加到 AltStore](altstore://source?url=https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json)
 - 手动添加：`https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json`
-- [📚 活目录搜索](https://hooerlab.github.io/zemo-lab/#catalog) · [🌠 许愿池](https://github.com/HOOERLAB/zemo-lab/issues/new?template=wish.yml) · [🤖 本地无审核 AI 指南](https://hooerlab.github.io/local-ai-guide/)
+- [📚 活目录搜索](https://hooerlab.github.io/zemo-lab/#catalog) · [🌠 许愿池](https://github.com/HOOERLAB/zemo-lab/issues/new?template=wish.yml) · [🤖 本地无审核 AI 指南](https://hooerlab.github.io/local-ai-guide/) · [🧩 Muse 中文技能活源](https://hooerlab.github.io/muse-zh-hub/)
 
 **为什么选 HOOERLAB**：🛡️ 每天验活不喂烂源 · 🇨🇳 中文精选 + 免电脑自签全链路教程 · 🤖 本地无审核 AI 全套指南。
 
