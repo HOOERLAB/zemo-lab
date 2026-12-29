@@ -22,6 +22,17 @@
 <a href="#战绩"><img src="https://img.shields.io/badge/📊-战绩-581C87?style=for-the-badge"></a>
 </p>
 
+## ⚡ 一键添加源
+
+**505 个精选 App，每天自动更新、逐个验活**（失效打标，连续失效 3 天下架）。
+
+- [一键加到 SideStore](sidestore://source?url=https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json)
+- [一键加到 AltStore](altstore://source?url=https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json)
+- 手动添加：`https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json`
+- [📚 活目录搜索](https://hooerlab.github.io/zemo-lab/#catalog) · [🌠 许愿池](https://github.com/HOOERLAB/zemo-lab/issues/new?template=wish.yml) · [🤖 本地无审核 AI 指南](https://hooerlab.github.io/local-ai-guide/)
+
+**为什么选 HOOERLAB**：🛡️ 每天验活不喂烂源 · 🇨🇳 中文精选 + 免电脑自签全链路教程 · 🤖 本地无审核 AI 全套指南。
+
 <a id="武器库"></a>
 
 ## 👑 S 级 · 桌面三名额
