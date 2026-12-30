@@ -1,3 +1,5 @@
+**中文** | [English](README.en.md)
+
 <p align="center"><a href="https://hooerlab.github.io/zemo-lab/"><img src="https://img.shields.io/badge/🌐-HOOERLAB%20专属主页-FACC15?style=for-the-badge"></a></p>
 
 <p align="center"><img src="assets/banner.png" alt="HOOERLAB" width="100%"></p>
