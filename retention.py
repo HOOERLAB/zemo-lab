@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HOOERLAB 留存三件套：失效检测 + 新 App 日报 + 许愿池入口注入。
+"""HOOERLAB 留存功能：失效检测 + 新 App 日报 + 许愿池入口注入。
 安全合并（旧名单为底）后轻量探测每个 App 最新下载链接；
 连续失效达到阈值的 App 自动下架（前 3 个钉住的 S 级豁免），
 失效计数存 health.json 跨天累计，workflow 必须把 health.json/daily 一起提交。
@@ -264,7 +264,7 @@ def build_section(today, total, added, updated, removed, health, checked_at):
 def main():
     now = datetime.datetime.now(HKT)
     today = now.strftime("%Y-%m-%d")
-    checked_at = now.strftime("%m-%d %H:%M")
+    checked_at = now.strftime("%m-%d %H:%M") + " (UTC+8)"
     with open(os.path.join(BASE, "source.json")) as f:
         old = json.load(f)
     apps, errors = merge(old)

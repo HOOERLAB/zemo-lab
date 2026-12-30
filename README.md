@@ -31,121 +31,75 @@
 - [一键加到 SideStore](sidestore://source?url=https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json)
 - [一键加到 AltStore](altstore://source?url=https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json)
 - 手动添加：`https://raw.githubusercontent.com/HOOERLAB/zemo-lab/main/source.json`
-- [📚 活目录搜索](https://hooerlab.github.io/zemo-lab/#catalog) · [🌠 许愿池](https://github.com/HOOERLAB/zemo-lab/issues/new?template=wish.yml) · [🤖 本地无审核 AI 指南](https://hooerlab.github.io/local-ai-guide/) · [🧩 Muse 中文技能活源](https://hooerlab.github.io/muse-zh-hub/)
+- [📚 活目录搜索](https://hooerlab.github.io/zemo-lab/#catalog) · [🌠 许愿池](https://github.com/HOOERLAB/zemo-lab/issues/new?template=wish.yml) · [🤖 本地无审核 AI 指南](https://hooerlab.github.io/local-ai-guide/) · [🧩 AI 中文技能活源（旗舰）](https://hooerlab.github.io/ai-zh-hub/) · [🧩 Muse 中文技能活源](https://hooerlab.github.io/muse-zh-hub/)
 
 **为什么选 HOOERLAB**：🛡️ 每天验活不喂烂源 · 🇨🇳 中文精选 + 免电脑自签全链路教程 · 🤖 本地无审核 AI 全套指南。
 
+## ⚡ HOOERLAB 四仓矩阵
+
+| 仓库 | 是什么 | 直达 |
+|---|---|---|
+| 🧩 **ai-zh-hub** | AI 中文技能活源（旗舰，全平台 Agent 技能 + 国产智能体频道） | [活目录](https://hooerlab.github.io/ai-zh-hub/) · [GitHub](https://github.com/HOOERLAB/ai-zh-hub) |
+| 🧩 **muse-zh-hub** | Muse 中文技能活源（Muse 专区） | [活目录](https://hooerlab.github.io/muse-zh-hub/) · [GitHub](https://github.com/HOOERLAB/muse-zh-hub) |
+| 📱 **zemo-lab** | 中文自签活源（505 个精选 App 每天验活） | [活目录](https://hooerlab.github.io/zemo-lab/) · [GitHub](https://github.com/HOOERLAB/zemo-lab) |
+| 🤖 **local-ai-guide** | 本地无审核 AI 全套指南（iPhone 离线跑大模型） | [活目录](https://hooerlab.github.io/local-ai-guide/) · [GitHub](https://github.com/HOOERLAB/local-ai-guide) |
+
+
 <a id="武器库"></a>
 
-## 👑 S 级 · 桌面三名额
+## ⚔️ 武器库 · 工具分级（通用介绍）
 
-> 免费签名物理上限就是 3 个。
+> 免费签名桌面名额只有 3 个，所以工具按「占不占桌面名额」分级：S 级占名额、A 级装进容器、AI 级本地跑模型。以下为公开工具的通用功能介绍，版本与下载以各项目官方 Release 为准。
 
-### 🥇 [LiveContainer + SideStore 合体版](https://github.com/LiveContainer/LiveContainer) · 🟢 运行中
+### 👑 S 级 · 桌面三名额
 
-一个名额装无限 App，证书已导入。
+- **[LiveContainer + SideStore 合体版](https://github.com/LiveContainer/LiveContainer)**：一个桌面名额里装多个 App 的容器方案，配合 SideStore 免电脑自签与续签。
+- **[Erosion-CN](https://github.com/Kianuni/Erosion-CN)**：锁开屏广告、改系统配置的工具。
+- **M3U8 Grab**：视频抓取工具。
 
-### 🥈 [Erosion-CN 1.0.19](https://github.com/Kianuni/Erosion-CN) · 🟢 运行中
+### ⚔️ A 级 · 容器内重武器
 
-锁开屏广告、改系统配置，2026-12-25 由 1.0.16 覆盖升级。
-
-### 🥉 M3U8 Grab 1.4.0 · 🟢 运行中
-
-视频抓取。
-
-## ⚔️ A 级 · 容器内重武器
-
-### StikDebug
-
-3.4.0 · JIT，已装已打开，配对文件未生成，我说用的时候再弄；只有简体中文，系统繁体时显示英文，可在 LiveContainer 长按 Settings→Language 改简体
-
-### Feather
-
-2.10.x · 签名工具，需开发者证书，待装
-
-### Husk
-
-3.4 · 跑 Android APK/PS4 包，需 JIT，建议装桌面但名额满，待装
-
-### MeloNX
-
-2.7 · Switch 模拟器，需 JIT，游戏/密钥自己合法准备，待装
-
-### UTM
-
-5.0.9 · Windows/Linux 虚拟机，待装
-
-### WQManager
-
-0.7.3 · 容器管理，已装 LiveContainer，能否读其他 App 容器未确认，需 App Group `group.mumu.wqmanager`
-
-### GoldenNugget Mobile
-
-10.1.1 · 配对完成、隧道未完成
-
-### GestaltX
-
-1.2.4 · 未改任何 MobileGestalt 值，改之前必须备份并导出原始 plist，是否成功导入未确认
-
-### iPadn
-
-2.3.5 Lite · 多 Apple ID 下载，小号已登录
-
-### AirBeep
-
-v3.0.8 · 通话录音提示音，IPA 已交付未确认安装，需开 iCloud Drive 且为「文件」App 开启，卸载前先解锁缓存
-
+- **[StikDebug](https://github.com/StikDebug/StikDebug)**：JIT 调试工具，给模拟器/虚拟机类 App 开 JIT。
+- **[Feather](https://github.com/claration/Feather)**：签名工具（需开发者证书）。
+- **[Husk](https://github.com/Leviidev/Husk)**：在 iOS 上跑 Android APK 等包的容器工具（需 JIT）。
+- **MeloNX**：Switch 模拟器（需 JIT，游戏与密钥请自行合法准备）。
+- **[UTM](https://github.com/utmapp/UTM)**：Windows/Linux 虚拟机。
+- **[WQManager](https://github.com/hseons/WQManager)**：App 容器管理工具。
+- **GoldenNugget Mobile / GestaltX**：系统配置类工具，改动前务必备份并导出原始配置。
+- **iPadn**：多 Apple ID 下载官方 IPA 的工具。
+- **[AirBeep](https://github.com/LinkPass888/AirBeep)**：通话录音提示音工具。
 
 ### 🤖 AI 级 · 本地无审核全家桶
 
-> 以下多为待装/计划，不要写成已装。
-
-### Off Grid AI
-
-一 App 全搞定首选，视频 Pro 付费
-
-### PocketPal + 去审核 Qwen3
-
-`hletrd/Qwen3-4B-Uncensored` 或 `Huihui-Qwen3-8B-abliterated`，Q4_K_M，不要下官方 Qwen
-
-### Draw Things + LUSTIFY
-
-写实真人/成人向生图，Juggernaut XL Ragnarok 为通用写实备选，832×1216、30 步、CFG 4
-
-### Wan 2.2
-
-文生视频/图生视频，手机端慢
-
-### Whisper Notes
-
-离线语音转文字
-
+- **Off Grid AI**：一个 App 搞定本地对话/生图/视频的入门选择。
+- **PocketPal + 去审核 Qwen3**：本地大模型，模型下载与参数见 [local-ai-guide](https://hooerlab.github.io/local-ai-guide/)。
+- **Draw Things + LUSTIFY**：本地生图。
+- **Wan 2.2**：本地文生视频/图生视频（手机端较慢）。
+- **Whisper Notes**：离线语音转文字。
 
 ---
-
-<a id="源中之王"></a>
 
 <a id="源中之王"></a>
 
 ## 🏆 源中之王 · 11 大软件源
 
 ### [🥇 1. 小王的 IPA 资源聚合 · 3912 个 App](https://github.com/Bakaflamemaster/ios-source)
-<p align="center"><a href="https://github.com/Bakaflamemaster/ios-source"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Bakaflamemaster&repo=ios-source&theme=tokyonight&hide_border=true" alt="🥇 1. 小王的 IPA 资源聚合 · 3912 个 App"></a></p>
+<p align="center"><a href="https://github.com/Bakaflamemaster/ios-source"><img src="https://img.shields.io/badge/GitHub-Bakaflamemaster%2Fios--source-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="🥇 1. 小王的 IPA 资源聚合 · 3912 个 App"></a></p>
 
 ### [🥈 2. vaeann 软件源 · 234 个中文 App](https://github.com/vaeann/AltSource)
-<p align="center"><a href="https://github.com/vaeann/AltSource"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vaeann&repo=AltSource&theme=tokyonight&hide_border=true" alt="🥈 2. vaeann 软件源 · 234 个中文 App"></a></p>
+<p align="center"><a href="https://github.com/vaeann/AltSource"><img src="https://img.shields.io/badge/GitHub-vaeann%2FAltSource-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="🥈 2. vaeann 软件源 · 234 个中文 App"></a></p>
 
 ### [🥉 3. Tony 的 SideStore 源 · 141](https://github.com/ztoooooo/sidestore)
-<p align="center"><a href="https://github.com/ztoooooo/sidestore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=ztoooooo&repo=sidestore&theme=tokyonight&hide_border=true" alt="🥉 3. Tony 的 SideStore 源 · 141"></a></p>
+<p align="center"><a href="https://github.com/ztoooooo/sidestore"><img src="https://img.shields.io/badge/GitHub-ztoooooo%2Fsidestore-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="🥉 3. Tony 的 SideStore 源 · 141"></a></p>
 
 ### [4. OmniSource · 128](https://github.com/Raynmahbub/OmniSource)
-<p align="center"><a href="https://github.com/Raynmahbub/OmniSource"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Raynmahbub&repo=OmniSource&theme=tokyonight&hide_border=true" alt="4. OmniSource · 128"></a></p>
+<p align="center"><a href="https://github.com/Raynmahbub/OmniSource"><img src="https://img.shields.io/badge/GitHub-Raynmahbub%2FOmniSource-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="4. OmniSource · 128"></a></p>
 
 ### [5. Kevin 源 · 55](https://github.com/KB01111/Sideload-Sources)
-<p align="center"><a href="https://github.com/KB01111/Sideload-Sources"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KB01111&repo=Sideload-Sources&theme=tokyonight&hide_border=true" alt="5. Kevin 源 · 55"></a></p>
+<p align="center"><a href="https://github.com/KB01111/Sideload-Sources"><img src="https://img.shields.io/badge/GitHub-KB01111%2FSideload--Sources-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="5. Kevin 源 · 55"></a></p>
 
 ### [6. AltGallery](https://github.com/bebound/AltGallery)
-<p align="center"><a href="https://github.com/bebound/AltGallery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=bebound&repo=AltGallery&theme=tokyonight&hide_border=true" alt="6. AltGallery"></a></p>
+<p align="center"><a href="https://github.com/bebound/AltGallery"><img src="https://img.shields.io/badge/GitHub-bebound%2FAltGallery-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="6. AltGallery"></a></p>
 
 ### [7. SideStore 社区源](https://community-apps.sidestore.io/sidecommunity.json)
 
@@ -154,43 +108,43 @@ v3.0.8 · 通话录音提示音，IPA 已交付未确认安装，需开 iCloud D
 ### [9. ShrubLibrary](https://shrublibrary.pages.dev/#/repositories)
 
 ### [10. luh-99 源大全](https://github.com/luh-99/SideStoreAndAltStore-Sources)
-<p align="center"><a href="https://github.com/luh-99/SideStoreAndAltStore-Sources"><img src="https://github-readme-stats.vercel.app/api/pin/?username=luh-99&repo=SideStoreAndAltStore-Sources&theme=tokyonight&hide_border=true" alt="10. luh-99 源大全"></a></p>
+<p align="center"><a href="https://github.com/luh-99/SideStoreAndAltStore-Sources"><img src="https://img.shields.io/badge/GitHub-luh--99%2FSideStoreAndAltStore--Sources-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="10. luh-99 源大全"></a></p>
 
 ### [11. 官方模拟器源](https://github.com/utmapp/UTM)
-<p align="center"><a href="https://github.com/utmapp/UTM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=utmapp&repo=UTM&theme=tokyonight&hide_border=true" alt="11. 官方模拟器源"></a></p>
+<p align="center"><a href="https://github.com/utmapp/UTM"><img src="https://img.shields.io/badge/GitHub-utmapp%2FUTM-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="11. 官方模拟器源"></a></p>
 
 <a id="官方直达"></a>
 
 ## 🌟 官方项目直达
 
-### [awesome-ios-sideloading](https://github.com/jaylydev/awesome-ios-sideloading)
-<p align="center"><a href="https://github.com/jaylydev/awesome-ios-sideloading"><img src="https://github-readme-stats.vercel.app/api/pin/?username=jaylydev&repo=awesome-ios-sideloading&theme=tokyonight&hide_border=true" alt="awesome-ios-sideloading"></a></p>
+### [open-source-ios-apps · 开源 iOS App 大全](https://github.com/dkhamsing/open-source-ios-apps)
+<p align="center"><a href="https://github.com/dkhamsing/open-source-ios-apps"><img src="https://img.shields.io/badge/GitHub-dkhamsing%2Fopen--source--ios--apps-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="dkhamsing/open-source-ios-apps"></a></p>
 
 ### [LiveContainer](https://github.com/LiveContainer/LiveContainer)
-<p align="center"><a href="https://github.com/LiveContainer/LiveContainer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=LiveContainer&repo=LiveContainer&theme=tokyonight&hide_border=true" alt="LiveContainer"></a></p>
+<p align="center"><a href="https://github.com/LiveContainer/LiveContainer"><img src="https://img.shields.io/badge/GitHub-LiveContainer%2FLiveContainer-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="LiveContainer"></a></p>
 
 ### [SideStore](https://github.com/SideStore/SideStore)
-<p align="center"><a href="https://github.com/SideStore/SideStore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SideStore&repo=SideStore&theme=tokyonight&hide_border=true" alt="SideStore"></a></p>
+<p align="center"><a href="https://github.com/SideStore/SideStore"><img src="https://img.shields.io/badge/GitHub-SideStore%2FSideStore-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="SideStore"></a></p>
 
 ### [StikDebug](https://github.com/StikDebug/StikDebug)
-<p align="center"><a href="https://github.com/StikDebug/StikDebug"><img src="https://github-readme-stats.vercel.app/api/pin/?username=StikDebug&repo=StikDebug&theme=tokyonight&hide_border=true" alt="StikDebug"></a></p>
+<p align="center"><a href="https://github.com/StikDebug/StikDebug"><img src="https://img.shields.io/badge/GitHub-StikDebug%2FStikDebug-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="StikDebug"></a></p>
 
 ### [Feather](https://github.com/claration/Feather)
-<p align="center"><a href="https://github.com/claration/Feather"><img src="https://github-readme-stats.vercel.app/api/pin/?username=claration&repo=Feather&theme=tokyonight&hide_border=true" alt="Feather"></a></p>
+<p align="center"><a href="https://github.com/claration/Feather"><img src="https://img.shields.io/badge/GitHub-claration%2FFeather-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Feather"></a></p>
 
 ### [Erosion-CN](https://github.com/Kianuni/Erosion-CN)
-<p align="center"><a href="https://github.com/Kianuni/Erosion-CN"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Kianuni&repo=Erosion-CN&theme=tokyonight&hide_border=true" alt="Erosion-CN"></a></p>
+<p align="center"><a href="https://github.com/Kianuni/Erosion-CN"><img src="https://img.shields.io/badge/GitHub-Kianuni%2FErosion--CN-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Erosion-CN"></a></p>
 
 ### [Husk](https://github.com/Leviidev/Husk)
-<p align="center"><a href="https://github.com/Leviidev/Husk"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Leviidev&repo=Husk&theme=tokyonight&hide_border=true" alt="Husk"></a></p>
+<p align="center"><a href="https://github.com/Leviidev/Husk"><img src="https://img.shields.io/badge/GitHub-Leviidev%2FHusk-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Husk"></a></p>
 
 ### [LiveContainer-Ultimate](https://github.com/search?q=LiveContainer-Ultimate&type=repositories)
 
 ### [WQManager](https://github.com/hseons/WQManager)
-<p align="center"><a href="https://github.com/hseons/WQManager"><img src="https://github-readme-stats.vercel.app/api/pin/?username=hseons&repo=WQManager&theme=tokyonight&hide_border=true" alt="WQManager"></a></p>
+<p align="center"><a href="https://github.com/hseons/WQManager"><img src="https://img.shields.io/badge/GitHub-hseons%2FWQManager-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="WQManager"></a></p>
 
 ### [AirBeep](https://github.com/LinkPass888/AirBeep)
-<p align="center"><a href="https://github.com/LinkPass888/AirBeep"><img src="https://github-readme-stats.vercel.app/api/pin/?username=LinkPass888&repo=AirBeep&theme=tokyonight&hide_border=true" alt="AirBeep"></a></p>
+<p align="center"><a href="https://github.com/LinkPass888/AirBeep"><img src="https://img.shields.io/badge/GitHub-LinkPass888%2FAirBeep-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="AirBeep"></a></p>
 
 <a id="自签教程"></a>
 
@@ -263,21 +217,21 @@ PersistentKeepalive = 25
 
 <a id="路线图"></a>
 
-<a id="路线图"></a>
-
 ## 🎯 路线图
 
 - ✅ 免电脑自签打通
 - ✅ 武器库成型
 - ✅ 建好 HOOERLAB 仓库
-- ⏳ 本地无审核 AI 全家桶
-- ⏳ 自己的 source.json（让仓库变成真软件源）
+- ✅ 本地无审核 AI 指南已上线（[local-ai-guide](https://hooerlab.github.io/local-ai-guide/) 八章 + 模型下载链）
+- ✅ 自己的 source.json 已上线（505 个精选 App，每天自动更新 + 逐个验活，一键加到 SideStore / AltStore）
 - ⏳ 第一个 iPhone App
-- 🏆 别人收藏我的仓库
+- 🏆 别人收藏我的仓库 · 已有 4 Star（2026-12-30 实查），继续冲
 
 <a id="战绩"></a>
 
 ## 📊 战绩面板
+
+⭐ **4 Star**（2026-12-30 实查）· 505 个精选 App · 链接可用率 96.0%（485/505）· 每天自动更新验活（UTC+8）
 
 <p align="center"><img src="https://streak-stats.demolab.com?user=HOOERLAB&theme=tokyonight&hide_border=true" alt="Streak"></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=HOOERLAB&color=A855F7&style=for-the-badge&label=Visitors"></p>
@@ -285,4 +239,5 @@ PersistentKeepalive = 25
 ---
 
 <p align="center"><b>2025 年圣诞节开张 · 不升系统 · 不用电脑 · 不受审核</b></p>
+<p align="center">MIT License · © 2025-2026 HOOERLAB · <a href="LICENSE">LICENSE</a></p>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"></p>
