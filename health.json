@@ -1,126 +1,21 @@
 {
-  "checked_at": "01-01 05:45 (UTC+8)",
-  "ok_apps": 503,
-  "dead_apps": 5,
-  "unique_urls": 523,
+  "checked_at": "01-02 06:01 (UTC+8)",
+  "ok_apps": 514,
+  "dead_apps": 21,
+  "unique_urls": 532,
   "dead": [
     {
       "apps": [
-        "ARMSX2"
+        "Chirp"
       ],
-      "url": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261220/ARMSX2-nightly-20261220-30f990c113-iOS-arm64.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "BCD"
-      ],
-      "url": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "AZCar 零控"
-      ],
-      "url": "https://github.com/DaZuiZZZZ/AZCarZero/releases/download/v2.6.0/AZCarZero-2.6.0.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "Harbor"
-      ],
-      "url": "https://github.com/dynnx/pier-ios/releases/download/v1.7.0/Harbor-iOS.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "ipatool"
-      ],
-      "url": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.5.2/ipatool-ios.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "MarcoMovie"
-      ],
-      "url": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.1/MarcoMovie-0.9.1-ios-iphone-ipad-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "Multigravity"
-      ],
-      "url": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.8-beta.2-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "noise"
-      ],
-      "url": "https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "Skydive DeepSeek版"
-      ],
-      "url": "https://github.com/nano-sketch/skydive-deepseek/releases/download/build-1/Skydive-DeepSeek-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "WyGram"
-      ],
-      "url": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "WTMate"
-      ],
-      "url": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "尽欢"
-      ],
-      "url": "https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
+      "url": "https://github.com/YouZiFeiLe/Chirp/releases/download/2026.12.6.B1-alpha/Chirp-iOS-2026.12.6.B1-alpha.ipa",
       "code": 404
     },
     {
       "apps": [
         "小果影视"
       ],
-      "url": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20261231.6f05a83-ios-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "屏幕翻译"
-      ],
-      "url": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.3/ScreenTranslator-0.1.3-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "红旗LINK"
-      ],
-      "url": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "网络测速"
-      ],
-      "url": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
-      "code": 404
-    },
-    {
-      "apps": [
-        "轻驭 LeapLite"
-      ],
-      "url": "https://github.com/DaZuiZZZZ/LeapLite/releases/download/v1.67.1/LeapLite-1.67.1.ipa",
+      "url": "https://github.com/Xanerix/guoapp/releases/download/app-pre-release/guoapp-2.0.7%2B119-pre.20270101.6a792c4-ios-unsigned.ipa",
       "code": 404
     },
     {
@@ -132,9 +27,44 @@
     },
     {
       "apps": [
-        "随身工具"
+        "阿鸿水印"
       ],
-      "url": "https://github.com/ouerjia/ipa_app/releases/download/latest/ToolBox.ipa",
+      "url": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.4-build.8/AhongWatermark-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "领克08数字钥匙"
+      ],
+      "url": "https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "柠萌转译"
+      ],
+      "url": "https://github.com/zhoupeng45/ningmeng-transcribe/releases/download/v1.0.0/ningmeng-transcribe-1.0.0-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "AZCar 零控"
+      ],
+      "url": "https://github.com/DaZuiZZZZ/AZCarZero/releases/download/v2.5.3/AZCarZero-2.5.3.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "BCD"
+      ],
+      "url": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "ipatool"
+      ],
+      "url": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.4.0/ipatool-ios.ipa",
       "code": 404
     },
     {
@@ -146,16 +76,58 @@
     },
     {
       "apps": [
-        "阿鸿水印"
+        "noise"
       ],
-      "url": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.4-build.8/AhongWatermark-unsigned.ipa",
+      "url": "https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
       "code": 404
     },
     {
       "apps": [
-        "Mangayomi"
+        "WyGram"
       ],
-      "url": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.9/Mangayomi-v0.9.9-ios.ipa",
+      "url": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "Multigravity"
+      ],
+      "url": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.8-beta.2-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "WTMate"
+      ],
+      "url": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "Skydive DeepSeek版"
+      ],
+      "url": "https://github.com/nano-sketch/skydive-deepseek/releases/download/build-1/Skydive-DeepSeek-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "尽欢"
+      ],
+      "url": "https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "屏幕翻译"
+      ],
+      "url": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.3/ScreenTranslator-0.1.3-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "网络测速"
+      ],
+      "url": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
       "code": 404
     },
     {
@@ -167,18 +139,55 @@
     },
     {
       "apps": [
-        "领克08数字钥匙"
+        "随身工具"
       ],
-      "url": "https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa",
+      "url": "https://github.com/ouerjia/ipa_app/releases/download/latest/ToolBox.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "红旗LINK"
+      ],
+      "url": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "轻驭 LeapLite"
+      ],
+      "url": "https://github.com/DaZuiZZZZ/LeapLite/releases/download/v1.67.1/LeapLite-1.67.1.ipa",
+      "code": 404
+    },
+    {
+      "apps": [
+        "Mangayomi"
+      ],
+      "url": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.9/Mangayomi-v0.9.9-ios.ipa",
       "code": 404
     }
   ],
   "unknown": [],
   "dead_streak": {
-    "com.wonteddiscovery.shionlocal": 2,
-    "com.ahongtools.AhongWatermark": 1,
-    "com.yingshib.xg": 1,
-    "com.armsx2.ios": 2,
-    "com.uaena.lynk08key": 2
+    "com.thebcd69.bcd": 1,
+    "xyz.nextalone.nagram": 1,
+    "com.yingshib.xg": 2,
+    "com.hqlink.ios": 1,
+    "com.jinhuan.nativeapp": 1,
+    "rs.ipatool.ios": 1,
+    "com.wuru.screentranslator": 1,
+    "com.ouerjia.toolbox": 1,
+    "cn.imartin.leaplite": 1,
+    "com.ahongtools.AhongWatermark": 2,
+    "com.azcar.lingkong": 1,
+    "com.lcs.wtmate": 1,
+    "com.nails808.noise": 1,
+    "com.cutiepy.cutiepy": 1,
+    "com.yehaoge.speedtest": 1,
+    "cn.youzifeile.chirp": 1,
+    "com.ghsaimo.antigravity": 1,
+    "me.cranci.sulfur": 1,
+    "com.kodjodevf.mangayomi": 1,
+    "com.nano.skydive": 1,
+    "com.ningmeng.transcribe": 1
   }
 }
