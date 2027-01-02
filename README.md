@@ -35,7 +35,17 @@
 
 **为什么选 HOOERLAB**：🛡️ 每天验活不喂烂源 · 🇨🇳 中文精选 + 免电脑自签全链路教程 · 🤖 本地无审核 AI 全套指南。
 
-## ⚡ HOOERLAB 四仓矩阵
+## 🚄 HOOERLAB 自有 App · 巢抢票（12306）
+
+**巢抢票**是 HOOERLAB 第一个 iPhone App，专为 12306 火车票而做，目标一句话：**让抢票这件事本身消失**——覆盖黄牛全部打法，任何人登录就能抢，不识字也可以。
+
+- 🗺️ **全国 3440 个车站 + 3162 站起售表**，同城撒网 239 组出发/到达组合，买长乘短、枢纽中转全覆盖
+- 🔴 **有票全屏红条大按钮**，点按直跳购票页；简易大按钮 + 语音播报，老年人也能用
+- 🔐 **App 内预登 12306 官方页**，密码只在官方页输入、App 不读不存，有票秒跳转
+- ⏰ 按各站起售时刻冲刺盯票，未支付回流、退票潮时段自动加密查询
+- 📱 源码仓 `nest-ticket-ios`（私有开发中），已上真机实测
+
+## ⚡ HOOERLAB 五仓矩阵
 
 | 仓库 | 是什么 | 直达 |
 |---|---|---|
@@ -43,6 +53,7 @@
 | 🧩 **muse-zh-hub** | Muse 中文技能活源（Muse 专区） | [活目录](https://hooerlab.github.io/muse-zh-hub/) · [GitHub](https://github.com/HOOERLAB/muse-zh-hub) |
 | 📱 **zemo-lab** | 中文自签活源（505 个精选 App 每天验活） | [活目录](https://hooerlab.github.io/zemo-lab/) · [GitHub](https://github.com/HOOERLAB/zemo-lab) |
 | 🤖 **local-ai-guide** | 本地无审核 AI 全套指南（iPhone 离线跑大模型） | [活目录](https://hooerlab.github.io/local-ai-guide/) · [GitHub](https://github.com/HOOERLAB/local-ai-guide) |
+| 🚄 **nest-ticket-ios** | 巢抢票 · 12306 抢票 iPhone App（HOOERLAB 自有 App，私有开发中） | — |
 
 
 <a id="武器库"></a>
@@ -224,7 +235,7 @@ PersistentKeepalive = 25
 - ✅ 建好 HOOERLAB 仓库
 - ✅ 本地无审核 AI 指南已上线（[local-ai-guide](https://hooerlab.github.io/local-ai-guide/) 八章 + 模型下载链）
 - ✅ 自己的 source.json 已上线（505 个精选 App，每天自动更新 + 逐个验活，一键加到 SideStore / AltStore）
-- ⏳ 第一个 iPhone App
+- ✅ 第一个 iPhone App：巢抢票（12306）已上真机实测
 - 🏆 别人收藏我的仓库 · 已有 4 Star（2026-12-30 实查），继续冲
 
 <a id="战绩"></a>
