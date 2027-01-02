@@ -17,9 +17,15 @@
 
 **Why HOOERLAB**: 🛡️ daily link checks, no rotten sources · 🇨🇳 Chinese-curated picks + a full no-computer sideloading tutorial · 🤖 a complete local uncensored AI guide.
 
-## 🚄 HOOERLAB's Own App · Nest Ticket (12306)
+## 🚄 HOOERLAB 12306 Project · Smart Ticket Refresh & Booking
 
-**Nest Ticket （巢抢票）** is HOOERLAB's first iPhone app, built for China Railway 12306 train tickets. The goal in one line: **make ticket-grabbing itself disappear** — covering every scalper playbook, usable by anyone who can log in, no literacy required.
+### [12306](https://github.com/HOOERLAB/12306)
+
+**[HOOERLAB/12306](https://github.com/HOOERLAB/12306)** (forked from [testerSunshine/12306](https://github.com/testerSunshine/12306)): **12306 smart ticket refreshing and booking**. Now part of HOOERLAB, master branch, 435 commits.
+
+### Nest Ticket · HOOERLAB's Own App
+
+**Nest Ticket** （巢抢票）** is HOOERLAB's first iPhone app, built for China Railway 12306 train tickets. The goal in one line: **make ticket-grabbing itself disappear** — covering every scalper playbook, usable by anyone who can log in, no literacy required.
 
 - 🗺️ **3,440 stations nationwide + sale-time table for 3,162 stations**, 239 same-city departure/arrival combinations, buy-long-ride-short and hub transfers included
 - 🔴 **Full-screen red alert button** the moment tickets appear, jumping straight to the booking page; big-button UI + voice announcements
@@ -35,6 +41,7 @@
 | 🧩 **muse-zh-hub** | Muse Chinese skills live source | [Catalog](https://hooerlab.github.io/muse-zh-hub/) · [GitHub](https://github.com/HOOERLAB/muse-zh-hub) |
 | 📱 **zemo-lab** | Chinese sideloading live source (505 curated apps, checked daily) | [Catalog](https://hooerlab.github.io/zemo-lab/) · [GitHub](https://github.com/HOOERLAB/zemo-lab) |
 | 🤖 **local-ai-guide** | Local uncensored AI guide (run LLMs offline on iPhone) | [Guide](https://hooerlab.github.io/local-ai-guide/) · [GitHub](https://github.com/HOOERLAB/local-ai-guide) |
+| 🚄 **12306** | 12306 smart ticket refreshing & booking (forked from testerSunshine/12306) | [GitHub](https://github.com/HOOERLAB/12306) |
 | 🚄 **nest-ticket-ios** | Nest Ticket · 12306 train-ticket iPhone app (HOOERLAB's own app, private development) | — |
 
 ## ⚔️ Arsenal · tool tiers
