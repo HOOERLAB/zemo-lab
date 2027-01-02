@@ -1,0 +1,783 @@
+{
+  "date": "2027-01-03",
+  "total": 550,
+  "added": [
+    {
+      "name": "AniNext",
+      "bundleIdentifier": "com.animecompanion.ios",
+      "version": "0.62.151",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/goon-123.png?size=460",
+      "downloadURL": "https://github.com/goon-123/AniNext/releases/download/v0.62.151/AniNext-0.62.151-build306-unsigned.ipa"
+    },
+    {
+      "name": "BBPlayer",
+      "bundleIdentifier": "com.roitium.bbplayer",
+      "version": "1.4.0",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/dusttrustrs.png?size=460",
+      "downloadURL": "https://github.com/dusttrustrs/BBPlayer-iOS/releases/download/v1.4.0-iOS/BBPlayer_v1.4.0_iOS15_unsigned.ipa"
+    },
+    {
+      "name": "LumaStand",
+      "bundleIdentifier": "com.verozguf.lumastand",
+      "version": "1.0.0",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/Verozguf.png?size=256",
+      "downloadURL": "https://github.com/Verozguf/LumaStand/releases/download/latest/LumaStand.ipa"
+    },
+    {
+      "name": "Solen",
+      "bundleIdentifier": "com.solen.browser",
+      "version": "0.7",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/barismd.png?size=460",
+      "downloadURL": "https://github.com/barismd/solen/releases/download/v0.7/Solen.ipa"
+    },
+    {
+      "name": "Cyanide",
+      "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+      "version": "2.0.14",
+      "date": "2027-01-01",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Cyanide/icon.webp",
+      "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-12/Cyanide-2.0.14-beta12.ipa"
+    },
+    {
+      "name": "Freeside",
+      "bundleIdentifier": "com.freeside.app",
+      "version": "1.0.2",
+      "date": "2027-01-01",
+      "iconURL": "https://github.com/enzoreael.png?size=256",
+      "downloadURL": "https://github.com/enzoreael/freeside/releases/download/v1.0.2/Freeside.ipa"
+    },
+    {
+      "name": "ISwipeClean",
+      "bundleIdentifier": "com.phohoccode.iswipeclean",
+      "version": "2.1.0",
+      "date": "2027-01-01",
+      "iconURL": "https://github.com/phohoccode.png?size=256",
+      "downloadURL": "https://github.com/phohoccode/ISwipeClean/releases/download/v2.1.0/ISwipeClean-v2.1.0-unsigned.ipa"
+    },
+    {
+      "name": "Pudd1e",
+      "bundleIdentifier": "com.poth0le.app",
+      "version": "27.1",
+      "date": "2027-01-01",
+      "iconURL": "https://github.com/uirusu1234sub-dev.png?size=256",
+      "downloadURL": "https://github.com/uirusu1234sub-dev/Pudd1e-releases/releases/download/v27.1-beta1/Pudd1e-27.1-Beta1.ipa"
+    },
+    {
+      "name": "Cartouche",
+      "bundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+      "version": "0.26.0",
+      "date": "2026-12-30",
+      "iconURL": "https://github.com/cartouche-app.png?size=460",
+      "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.26.0/Cartouche-0.26.0-Own-Certificate.ipa"
+    },
+    {
+      "name": "领克08数字钥匙",
+      "bundleIdentifier": "com.uaena.lynk08key",
+      "version": "0.3.0",
+      "date": "2026-12-30",
+      "iconURL": "https://github.com/uaena112.png?size=256",
+      "downloadURL": "https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa"
+    },
+    {
+      "name": "ARMSX1",
+      "bundleIdentifier": "com.armsx.armsx1",
+      "version": "0.4.0",
+      "date": "2026-12-29",
+      "iconURL": "https://raw.githubusercontent.com/ARMSX2/ARMSX1/ios-0.4.0/icons/AppIconLarge.png",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX1/releases/download/ios-0.4.0/ArmSX1-tvOS-unsigned.ipa"
+    },
+    {
+      "name": "本地汐音",
+      "bundleIdentifier": "com.wonteddiscovery.shionlocal",
+      "version": "1.0.1",
+      "date": "2026-12-25",
+      "iconURL": "https://github.com/WontedDiscovery.png?size=256",
+      "downloadURL": "https://github.com/WontedDiscovery/ShionLocal-iOS/releases/download/v1.0.1/ShionLocal-unsigned.ipa"
+    },
+    {
+      "name": "TendieMaker",
+      "bundleIdentifier": "com.tendiemaker.app",
+      "version": "1.1.2",
+      "date": "2026-12-22",
+      "iconURL": "https://github.com/mikevillarroel.png?size=460",
+      "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa"
+    },
+    {
+      "name": "TunnelBox",
+      "bundleIdentifier": "com.mikevillarroel.tunnelspike",
+      "version": "1.0.8",
+      "date": "2026-12-22",
+      "iconURL": "https://github.com/mikevillarroel.png?size=460",
+      "downloadURL": "https://github.com/mikevillarroel/tunnelbox/releases/download/v1.0.8/TunnelBox-1.0.8.ipa"
+    },
+    {
+      "name": "Halopane",
+      "bundleIdentifier": "io.github.koksalberkay.halopane",
+      "version": "0.2.2",
+      "date": "2026-11-30",
+      "iconURL": "https://github.com/KoksalBerkay.png?size=460",
+      "downloadURL": "https://github.com/KoksalBerkay/Halopane/releases/download/v0.2.2/Halopane.ipa"
+    },
+    {
+      "name": "Layers",
+      "bundleIdentifier": "com.mikevillarroel.layers",
+      "version": "1.0.7",
+      "date": "2026-11-28",
+      "iconURL": "https://github.com/mikevillarroel.png?size=460",
+      "downloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa"
+    }
+  ],
+  "updated": [
+    {
+      "name": "Animeko",
+      "bundleIdentifier": "org.animeko.animeko",
+      "version": "6.5.2",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Animeko/icon.webp",
+      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+      "fromVersion": "6.5.1"
+    },
+    {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "version": "6.0",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/6.0/Antunes-6.0.ipa",
+      "fromVersion": "5.8"
+    },
+    {
+      "name": "APP",
+      "bundleIdentifier": "com.pxx917144686.App",
+      "version": "3.4.1",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.4.1/APP_3.4.1.ipa",
+      "fromVersion": "3.4.0"
+    },
+    {
+      "name": "Chogumi",
+      "bundleIdentifier": "io.github.touhougo.chogumi",
+      "version": "0.3.1",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/TouhouGO.png?size=256",
+      "downloadURL": "https://github.com/TouhouGO/Chogumi-iOS/releases/download/v0.3.1/Chogumi-0.3.1-Release-unsigned.ipa",
+      "fromVersion": "0.3.0"
+    },
+    {
+      "name": "酷安跨平台版",
+      "bundleIdentifier": "com.coolapk.desktop",
+      "version": "1.53.0",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/coolapk-desktop.png?size=460",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.53.0-beta.3/coolapk-v1.53.0-beta.3-ios-arm64-unsigned.ipa",
+      "fromVersion": "1.52.0"
+    },
+    {
+      "name": "Enji",
+      "bundleIdentifier": "com.mcdfsteve.enji",
+      "version": "0.8.3",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/main/assets/icon/enji.png",
+      "downloadURL": "https://github.com/MCDFsteve/Enji/releases/download/v0.8.3/Enji-0.8.3-ios.ipa",
+      "fromVersion": "0.8.1"
+    },
+    {
+      "name": "Eroko",
+      "bundleIdentifier": "app.eroko.reader",
+      "version": "0.12.6",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/RickyUKI/Eroko/main/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.12.6/Eroko-0.12.6.ipa",
+      "fromVersion": "0.12.5"
+    },
+    {
+      "name": "HentaiPark",
+      "bundleIdentifier": "com.hentaipark.hentaiPark",
+      "version": "0.21.0",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/v0.21.0/clients/apple/App/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "downloadURL": "https://github.com/twobirdsfly/Hentai-Park/releases/download/v0.21.0/HentaiPark-0.21.0-110-ios-arm64-unsigned.ipa",
+      "fromVersion": "0.20.0"
+    },
+    {
+      "name": "Jasmine",
+      "bundleIdentifier": "opensource.jasmine",
+      "version": "1.8.5",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/ComicSparks/jasmine/master/images/ic.png",
+      "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.5/jasmine-v1.8.5-nosign.ipa",
+      "fromVersion": "1.8.2"
+    },
+    {
+      "name": "Jellume",
+      "bundleIdentifier": "app.altriayu.jellume",
+      "version": "1.39.11",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.39.11%2B191-gede8082e96fd/Jellume-1.39.11-ios-unsigned.ipa",
+      "fromVersion": "1.36.0"
+    },
+    {
+      "name": "Kazumi-Swift",
+      "bundleIdentifier": "com.linkpass.kazumi",
+      "version": "3.2.5",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Kazumi-Swift/icon.webp",
+      "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa",
+      "fromVersion": "3.2.4"
+    },
+    {
+      "name": "LiquidMusic",
+      "bundleIdentifier": "app.bain.liquidmusic",
+      "version": "1.2.2",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/bain46299-creator.png?size=256",
+      "downloadURL": "https://github.com/bain46299-creator/LiquidMusic-iOS/releases/download/v1.2.2/LiquidMusic-1.2.2-unsigned.ipa",
+      "fromVersion": "1.1.6"
+    },
+    {
+      "name": "Lyric Float",
+      "bundleIdentifier": "app.lyricfloat.remote",
+      "version": "2.1.1",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/TristanSibug.png?size=256",
+      "downloadURL": "https://github.com/TristanSibug/LyricFloat/releases/download/v2.1.1/LyricFloat.ipa",
+      "fromVersion": "2.1.0"
+    },
+    {
+      "name": "Madeira",
+      "bundleIdentifier": "com.willfaust.madeora",
+      "version": "0.3.35",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Madeira/icon.webp",
+      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+      "fromVersion": "0.3.31"
+    },
+    {
+      "name": "MambaKey",
+      "bundleIdentifier": "com.im.carcontrol.ios",
+      "version": "1.9.29",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/mastarai2024-del/mambakey/main/assets/icon.png",
+      "downloadURL": "https://github.com/mastarai2024-del/mambakey/releases/download/v1.9.29/MambaKey_v1.9.29_iOS_b27010202_unsigned.ipa",
+      "fromVersion": "1.9.27"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "com.moviepilot.app",
+      "version": "2.3.0",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/jxxghp.png?size=460",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.3.0/MoviePilot-2.3.0-ios-legacy-unsigned.ipa",
+      "fromVersion": "2.2.3"
+    },
+    {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "version": "0.4.29",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.29/mydouyin-ios-0.4.29-unsigned.ipa",
+      "fromVersion": "0.4.27"
+    },
+    {
+      "name": "OSM",
+      "bundleIdentifier": "com.onestopmedia.osm.ios",
+      "version": "0.3.8",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/hbq0405/osm-ios/main/OSMApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "downloadURL": "https://github.com/hbq0405/osm-ios/releases/download/v0.3.8/OSM-0.3.8-unsigned.ipa",
+      "fromVersion": "0.3.7"
+    },
+    {
+      "name": "Pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "version": "1.8.35",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.35/pikapika-v1.8.35-ios_nosign-flutter_3.38.4.ipa",
+      "fromVersion": "1.8.32"
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "version": "0.18.0",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/Eslzzyl/Pixiv-SwiftUI/master/Pixiv-SwiftUI/AppIcon.icon/Assets/AppIcon_1024%202.png",
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.18.0/Pixiv-SwiftUI.ipa",
+      "fromVersion": "0.17.2"
+    },
+    {
+      "name": "Plozz",
+      "bundleIdentifier": "com.thatcube.Plozz.selfbuild",
+      "version": "082.8",
+      "date": "2027-01-02",
+      "iconURL": "https://avatars.githubusercontent.com/u/16313090?v=4?size=256",
+      "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.8/Plozz-ios-unsigned.ipa",
+      "fromVersion": "082.7"
+    },
+    {
+      "name": "Polaris",
+      "bundleIdentifier": "app.polaris.ios",
+      "version": "0.8.2",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Polaris/icon.webp",
+      "downloadURL": "https://github.com/capbeard/polaris/releases/download/ipa-v0.8.2/polaris-v0.8.2-unsigned.ipa",
+      "fromVersion": "0.8.0"
+    },
+    {
+      "name": "Roost",
+      "bundleIdentifier": "yes.computer.roost",
+      "version": "1.9.0",
+      "date": "2027-01-02",
+      "iconURL": "https://avatars.githubusercontent.com/u/61700481?v=4?size=256",
+      "downloadURL": "https://github.com/yescomputer/Roost/releases/download/v1.9.0/Roost-v1.9.0-unsigned.ipa",
+      "fromVersion": "1.8.0"
+    },
+    {
+      "name": "Samae",
+      "bundleIdentifier": "com.hitori.samae",
+      "version": "3.9.13",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/Mikasa-san/Samae/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/Mikasa-san/Samae/releases/download/3.9.13/Samae_3.9.13.ipa",
+      "fromVersion": "3.9.9"
+    },
+    {
+      "name": "Signer",
+      "bundleIdentifier": "com.llamajose.signer",
+      "version": "0.3.3",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/llamajose/signer/main/app/Signer/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "downloadURL": "https://github.com/llamajose/signer/releases/download/v0.3.3/Signer-0.3.3-unsigned.ipa",
+      "fromVersion": "0.3.2"
+    },
+    {
+      "name": "Simple Live",
+      "bundleIdentifier": "com.xycz.simple-live",
+      "version": "1.13.6",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
+      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/1.13.6/SimpleLive-iOS-v1.13.6-unsigned.ipa",
+      "fromVersion": "1.13.5"
+    },
+    {
+      "name": "Sonora",
+      "bundleIdentifier": "com.finalflasher.sonora",
+      "version": "3.3.8",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/finalflasher.png?size=256",
+      "downloadURL": "https://github.com/finalflasher/sonora-ios/releases/download/v3.3.8/Sonora.ipa",
+      "fromVersion": "3.2.2"
+    },
+    {
+      "name": "Swiftlili",
+      "bundleIdentifier": "life.vae.Swiftlili",
+      "version": "2.3.0",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Swiftlili/icon.webp",
+      "downloadURL": "https://github.com/un1dea/Swiftlili/releases/download/v2.3.0/Swiftlili-2.3.0-iOS.ipa",
+      "fromVersion": "2.2.5"
+    },
+    {
+      "name": "TreeNB 树应用",
+      "bundleIdentifier": "com.openssai.app",
+      "version": "1.4.10",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/SheldonJoO/TreeNB/main/assets/treenb-app-icon.png",
+      "downloadURL": "https://github.com/SheldonJoO/TreeNB/releases/download/v1.4.10/TreeNB-202701021609-unsigned.ipa",
+      "fromVersion": "1.4.9"
+    },
+    {
+      "name": "TwinDesk",
+      "bundleIdentifier": "com.twindesk.ios",
+      "version": "4.0.4",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
+      "downloadURL": "https://github.com/InukaAsith/TwinDesk/releases/download/v4.0.4/TwinDesk.ipa",
+      "fromVersion": "3.6.5"
+    },
+    {
+      "name": "TwitchAdBlock",
+      "bundleIdentifier": "tv.twitch",
+      "version": "0.1.42",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/gunnerkidBT.png",
+      "downloadURL": "https://github.com/gunnerkidBT/TwitchAdBlock/releases/download/v32.5-0.1.42/TwitchMods-0.1.42-Twitch-32.5-no-plugins.ipa",
+      "fromVersion": "32.5"
+    },
+    {
+      "name": "Yorin",
+      "bundleIdentifier": "app.yorin.ios",
+      "version": "0.23.8",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/yorinapp.png?size=460",
+      "downloadURL": "https://github.com/yorinapp/yorin-ios/releases/download/v0.23.8-101/app.yorin.ios.friends.ipa",
+      "fromVersion": "0.23.7"
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "version": "0.11.2",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/9aa23b500f024f81ecfc8b7258ce19aeac15f23e/src/assets/images/icon.png",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.11.2/zhihu-minus-minus-v0.11.2-unsigned.ipa",
+      "fromVersion": "0.10.3"
+    },
+    {
+      "name": "澄影 Lucida",
+      "bundleIdentifier": "com.lucida.rebuild.ios",
+      "version": "7.2.0",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/Tiontec/lucida-camera-iOS/main/Rebuild/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "downloadURL": "https://github.com/Tiontec/lucida-camera-iOS/releases/download/v7.2.0/LucidaRebuild-ios-7.2.0-unsigned.ipa",
+      "fromVersion": "7.1.0"
+    },
+    {
+      "name": "BatSign",
+      "bundleIdentifier": "app.batsign.ios",
+      "version": "0.0.8",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/8yy.png?size=256",
+      "downloadURL": "https://github.com/8yy/BatSign/releases/download/v0.0.8/BatSign.ipa",
+      "fromVersion": "0.0.7"
+    },
+    {
+      "name": "ePhone",
+      "bundleIdentifier": "com.ephone.app",
+      "version": "2.2.19",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ePhone/icon.webp",
+      "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.19-build.86/ePhone-2.2.19-adhoc.ipa",
+      "fromVersion": "2.2.15"
+    },
+    {
+      "name": "SpeedBreaker",
+      "bundleIdentifier": "io.github.speedbreakerproject.SpeedBreaker",
+      "version": "0.2.12",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/SpeedBreakerProject.png?size=256",
+      "downloadURL": "https://github.com/SpeedBreakerProject/speedbreaker/releases/download/v0.2.12/SpeedBreaker-0.2.12-ios.ipa",
+      "fromVersion": "0.2.11"
+    },
+    {
+      "name": "NHShelf",
+      "bundleIdentifier": "dev.nhshelf.reader",
+      "version": "1.7.1",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/styxyyc.png?size=256",
+      "downloadURL": "https://github.com/styxyyc/NHShelf/releases/download/ios-v1.7.1/NHshelf-1.7.1-unsigned.ipa",
+      "fromVersion": "1.7.0"
+    },
+    {
+      "name": "MoviePilot",
+      "bundleIdentifier": "org.moviepilot.app",
+      "version": "2.3.0",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.3.0/MoviePilot-2.3.0-ios-legacy-unsigned.ipa",
+      "fromVersion": "2.2.3"
+    },
+    {
+      "name": "BookOrbit",
+      "bundleIdentifier": "site.angelstudio.bookorbit",
+      "version": "1.0.6",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/weststreetboy.png?size=256",
+      "downloadURL": "https://github.com/weststreetboy/bookorbit-ios-shell/releases/download/v1.0.6/BookOrbit.ipa",
+      "fromVersion": "1.0.3"
+    },
+    {
+      "name": "lara-f2",
+      "bundleIdentifier": "com.roooot.lara",
+      "version": "2.2.9",
+      "date": "2027-01-02",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lara-f2/icon.webp",
+      "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v2.2.9/lara-f2.ipa",
+      "fromVersion": "2.0.4"
+    },
+    {
+      "name": "枫阅 Fengyue",
+      "bundleIdentifier": "com.yl.com.fengyue.reader",
+      "version": "0.8.81",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/youringer.png?size=256",
+      "downloadURL": "https://github.com/youringer/fengyue/releases/download/v0.8.81/Fengyue.ipa",
+      "fromVersion": "0.8.78"
+    },
+    {
+      "name": "Emberline",
+      "bundleIdentifier": "com.portcaligo.emberline.native",
+      "version": "0.8.0",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/1446525.png?size=256",
+      "downloadURL": "https://github.com/1446525/emberline/releases/download/v0.8.0/Emberline-native-unsigned.ipa",
+      "fromVersion": "0.7.3"
+    },
+    {
+      "name": "PocketCraft",
+      "bundleIdentifier": "com.pocketcraft.launcher",
+      "version": "1.4.29",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/sss2443.png?size=256",
+      "downloadURL": "https://github.com/sss2443/PocketCraft/releases/download/v1.4.29/PocketCraft.ipa",
+      "fromVersion": "1.0.13"
+    },
+    {
+      "name": "MarcoMovie",
+      "bundleIdentifier": "com.pilipala.marcoMovie",
+      "version": "0.9.6",
+      "date": "2027-01-02",
+      "iconURL": "https://github.com/Pilipala9919.png?size=460",
+      "downloadURL": "https://github.com/Pilipala9919/MarcoMovie/releases/download/ios-v0.9.6/MarcoMovie-0.9.6-ios-iphone-ipad-unsigned.ipa",
+      "fromVersion": "0.9.4"
+    },
+    {
+      "name": "EmuPC",
+      "bundleIdentifier": "io.github.emupc.EmuPC",
+      "version": "2.1.5",
+      "date": "2026-12-31",
+      "iconURL": "https://github.com/yabdelsa2862-lab.png?size=460",
+      "downloadURL": "https://github.com/yabdelsa2862-lab/EmuPC/releases/download/v2.1.5/EmuPC-2.1.5.ipa",
+      "fromVersion": "2.1.4"
+    },
+    {
+      "name": "qBitControl",
+      "bundleIdentifier": "MikeMichael225.qBitControl",
+      "version": "1.4.2",
+      "date": "2026-08-11",
+      "iconURL": "https://github.com/Michael-128.png?size=460",
+      "downloadURL": "https://github.com/Michael-128/qBitControl/releases/download/build-ci-1.4.2-22/qBitControl.ipa",
+      "fromVersion": "1.4.1"
+    }
+  ],
+  "removed": [
+    {
+      "name": "阿鸿水印",
+      "bundleIdentifier": "com.ahongtools.AhongWatermark"
+    }
+  ],
+  "removed_dead": [
+    {
+      "name": "阿鸿水印",
+      "bundleIdentifier": "com.ahongtools.AhongWatermark",
+      "dead_streak": 3
+    }
+  ],
+  "health": {
+    "checked_at": "01-03 04:36 (UTC+8)",
+    "ok_apps": 526,
+    "dead_apps": 24,
+    "unique_urls": 546,
+    "dead": [
+      {
+        "apps": [
+          "Chirp"
+        ],
+        "url": "https://github.com/YouZiFeiLe/Chirp/releases/download/2026.12.6.B1-alpha/Chirp-iOS-2026.12.6.B1-alpha.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "MyVPN"
+        ],
+        "url": "https://github.com/sunshuaibo/myvpn/releases/download/v1.0.50/MyVPN-1.0.50-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "TwinDesk"
+        ],
+        "url": "https://github.com/InukaAsith/TwinDesk/releases/download/v4.0.4/TwinDesk.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "WCLab"
+        ],
+        "url": "https://github.com/huami1314/WCLab/releases/download/v2.0.6/WCLab_2.0.6.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "阿鸿水印"
+        ],
+        "url": "https://github.com/zhoubuhong/ahong-watermark-releases/releases/download/v1.5.4-build.8/AhongWatermark-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "柠萌转译"
+        ],
+        "url": "https://github.com/zhoupeng45/ningmeng-transcribe/releases/download/v1.0.0/ningmeng-transcribe-1.0.0-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "AZCar 零控"
+        ],
+        "url": "https://github.com/DaZuiZZZZ/AZCarZero/releases/download/v2.5.3/AZCarZero-2.5.3.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "BCD"
+        ],
+        "url": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1023/BCD.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "Cutiepy"
+        ],
+        "url": "https://github.com/muuushfique/Cutiepy/releases/download/v1.0.0/Cutiepy-iOS-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "ipatool"
+        ],
+        "url": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.4.0/ipatool-ios.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "noise"
+        ],
+        "url": "https://github.com/nails808/noise-ios/releases/download/v1.0.0/noise-ios-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "Multigravity"
+        ],
+        "url": "https://github.com/GHSaiMo/antigravity-mobile/releases/download/beta/Multigravity-v1.3.8-beta.2-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "WyGram"
+        ],
+        "url": "https://github.com/Wyatt323/WyGram/releases/download/v1.1.19-b41/WyGram.1.1.19.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "Skydive DeepSeek版"
+        ],
+        "url": "https://github.com/nano-sketch/skydive-deepseek/releases/download/build-1/Skydive-DeepSeek-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "WTMate"
+        ],
+        "url": "https://github.com/Lorroin/WTMate/releases/download/v1.7.1/WTMate-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "尽欢"
+        ],
+        "url": "https://github.com/Voun8/jinhuan-native/releases/download/v1.3.0/jinhuan-native-ios-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "屏幕翻译"
+        ],
+        "url": "https://github.com/wuru960429-art/screen-translator-ios/releases/download/v0.1.3/ScreenTranslator-0.1.3-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "网络测速"
+        ],
+        "url": "https://github.com/yehaoge/speedtest-iOS/releases/download/1.4.2/SpeedTest_v1.4.2.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "红旗LINK"
+        ],
+        "url": "https://github.com/WhyWhySeeYa/HQLINK-iOS/releases/download/v0.0.0.31/HongqiLINK-0.0.0.31-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "轻驭 LeapLite"
+        ],
+        "url": "https://github.com/DaZuiZZZZ/LeapLite/releases/download/v1.67.1/LeapLite-1.67.1.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "Mangayomi"
+        ],
+        "url": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.9/Mangayomi-v0.9.9-ios.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "Sora"
+        ],
+        "url": "https://github.com/cranci1/Sora/releases/download/1.3.0/Sulfur.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "随身工具"
+        ],
+        "url": "https://github.com/ouerjia/ipa_app/releases/download/latest/ToolBox.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "领克08数字钥匙"
+        ],
+        "url": "https://github.com/uaena112/lynk08-key/releases/download/v0.3.0/Lynk08Key-unsigned.ipa",
+        "code": 404
+      },
+      {
+        "apps": [
+          "本地汐音"
+        ],
+        "url": "https://github.com/WontedDiscovery/ShionLocal-iOS/releases/download/v1.0.1/ShionLocal-unsigned.ipa",
+        "code": 404
+      }
+    ],
+    "unknown": [],
+    "dead_streak": {
+      "com.ghsaimo.antigravity": 2,
+      "com.azcar.lingkong": 2,
+      "xyz.nextalone.nagram": 2,
+      "com.lcs.wtmate": 2,
+      "com.huami.wclab": 1,
+      "com.uaena.lynk08key": 1,
+      "com.jinhuan.nativeapp": 2,
+      "com.kodjodevf.mangayomi": 2,
+      "com.thebcd69.bcd": 2,
+      "com.twindesk.ios": 1,
+      "com.nano.skydive": 2,
+      "cn.youzifeile.chirp": 2,
+      "com.ningmeng.transcribe": 2,
+      "com.nails808.noise": 2,
+      "com.hqlink.ios": 2,
+      "com.wuru.screentranslator": 2,
+      "com.myvpn.client": 1,
+      "com.ouerjia.toolbox": 2,
+      "rs.ipatool.ios": 2,
+      "cn.imartin.leaplite": 2,
+      "com.cutiepy.cutiepy": 2,
+      "com.yehaoge.speedtest": 2,
+      "me.cranci.sulfur": 2,
+      "com.wonteddiscovery.shionlocal": 1
+    }
+  },
+  "upstream_errors": []
+}
