@@ -17,6 +17,16 @@
 
 **Why HOOERLAB**: 🛡️ daily link checks, no rotten sources · 🇨🇳 Chinese-curated picks + a full no-computer sideloading tutorial · 🤖 a complete local uncensored AI guide.
 
+## 🚄 HOOERLAB's Own App · Nest Ticket (12306)
+
+**Nest Ticket （巢抢票）** is HOOERLAB's first iPhone app, built for China Railway 12306 train tickets. The goal in one line: **make ticket-grabbing itself disappear** — covering every scalper playbook, usable by anyone who can log in, no literacy required.
+
+- 🗺️ **3,440 stations nationwide + sale-time table for 3,162 stations**, 239 same-city departure/arrival combinations, buy-long-ride-short and hub transfers included
+- 🔴 **Full-screen red alert button** the moment tickets appear, jumping straight to the booking page; big-button UI + voice announcements
+- 🔐 **In-app pre-login on the official 12306 page** — passwords are entered only on the official page, never read or stored by the app
+- ⏰ Sale-time sprint monitoring, with denser checks during unpaid-order release and refund-wave windows
+- 📱 Source repo `nest-ticket-ios` (private, in development), already tested on a real device
+
 ## ⚡ The HOOERLAB Matrix
 
 | Repo | What it is | Links |
@@ -25,6 +35,7 @@
 | 🧩 **muse-zh-hub** | Muse Chinese skills live source | [Catalog](https://hooerlab.github.io/muse-zh-hub/) · [GitHub](https://github.com/HOOERLAB/muse-zh-hub) |
 | 📱 **zemo-lab** | Chinese sideloading live source (505 curated apps, checked daily) | [Catalog](https://hooerlab.github.io/zemo-lab/) · [GitHub](https://github.com/HOOERLAB/zemo-lab) |
 | 🤖 **local-ai-guide** | Local uncensored AI guide (run LLMs offline on iPhone) | [Guide](https://hooerlab.github.io/local-ai-guide/) · [GitHub](https://github.com/HOOERLAB/local-ai-guide) |
+| 🚄 **nest-ticket-ios** | Nest Ticket · 12306 train-ticket iPhone app (HOOERLAB's own app, private development) | — |
 
 ## ⚔️ Arsenal · tool tiers
 
@@ -75,7 +86,7 @@ Free signing gives you only 3 home-screen slots, so tools are tiered by whether 
 - ✅ HOOERLAB repository built
 - ✅ Local uncensored AI guide live ([local-ai-guide](https://hooerlab.github.io/local-ai-guide/), 8 chapters + model downloads)
 - ✅ Our own source.json live (505 curated apps, daily updates + link checks, one-tap add to SideStore / AltStore)
-- ⏳ First iPhone app
+- ✅ First iPhone app: Nest Ticket (12306), tested on a real device
 - 🏆 Other people starring this repo · 4 stars so far (checked 2026-12-30)
 
 ## 📊 Stats
